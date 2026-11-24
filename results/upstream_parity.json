@@ -1,0 +1,20 @@
+{
+  "training_shots": 2048,
+  "compared": [
+    "valid",
+    "predicted_observable",
+    "iterations"
+  ],
+  "mismatches": {
+    "0.0": [
+      0,
+      0,
+      0
+    ],
+    "0.35": [
+      0,
+      0,
+      0
+    ]
+  }
+}

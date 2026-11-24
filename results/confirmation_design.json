@@ -1,0 +1,14 @@
+{
+  "shots": 131072,
+  "seed": 90739,
+  "models": [
+    "primary",
+    "fixed",
+    "time",
+    "designated_learning_curve",
+    "validation_selected_relay"
+  ],
+  "design": "Fresh independent replication, no fitting or reselection, same 95% paired upper bound and 0.10 percentage point margin.",
+  "freeze_sha256": "20bdade730b58fa7469ae097bac92d23c6e66ad5c68d6cdf640a0c6952f7cea0",
+  "sha256_unpacked_bytes": "1a85d678af8a0eb8e9f24cd88461505dae9d78690464e10f2a6d605a41977e97"
+}

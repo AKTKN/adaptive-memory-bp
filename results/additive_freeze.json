@@ -1,0 +1,10 @@
+{
+  "winner": 102,
+  "family": "local9_additive",
+  "families": {
+    "local9_additive": 102,
+    "local4_additive": 62
+  },
+  "config_sha256": "be452046927ef6fb857977ece60b01d947cedad3f076f610aa856dc2a0c50c0f",
+  "policies_sha256": "1fd021c378fccd711be7064f67f096c6ec52796217633f9a4bd8397383802444"
+}

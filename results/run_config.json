@@ -1,0 +1,34 @@
+{
+  "distance": 5,
+  "rounds": 5,
+  "basis": "z",
+  "sector": "basis",
+  "p": 0.003,
+  "max_iter": 200,
+  "gamma_bounds": [
+    -0.95,
+    0.95
+  ],
+  "llr_clip": 128.0,
+  "shots": {
+    "train": 16384,
+    "validation": 8192,
+    "test": 32768
+  },
+  "seeds": {
+    "train": 17291,
+    "validation": 28463,
+    "test": 39551,
+    "search": 127
+  },
+  "train_sizes": [
+    512,
+    2048,
+    8192,
+    16384
+  ],
+  "threads": 8,
+  "candidates_per_family": 96,
+  "resamplings": 12,
+  "noninferiority_pp": 0.1
+}

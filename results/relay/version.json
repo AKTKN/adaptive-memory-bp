@@ -1,0 +1,28 @@
+{
+  "relay-bp": "0.2.2",
+  "numpy": "2.5.5",
+  "recipes": {
+    "relay1_80": [
+      80,
+      60,
+      1
+    ],
+    "relay1_20": [
+      20,
+      20,
+      1
+    ],
+    "relay5_20": [
+      20,
+      20,
+      5
+    ]
+  },
+  "reference_gamma": 0.35,
+  "reference_interval": [
+    -0.254,
+    0.985
+  ],
+  "alpha": 1.0,
+  "shard_size": 256
+}

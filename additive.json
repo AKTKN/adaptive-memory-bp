@@ -1,0 +1,6 @@
+{
+  "seed": 17353,
+  "candidates_per_family": 96,
+  "resamplings": 12,
+  "design": "Secondary comparison of the projected literal additive update, trained without validation or test labels. Validation selects 4 or 9 features; no primary reranking."
+}

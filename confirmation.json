@@ -1,0 +1,6 @@
+{
+  "shots": 131072,
+  "seed": 90739,
+  "models": ["primary", "fixed", "time", "designated_learning_curve", "validation_selected_relay"],
+  "design": "Fresh independent replication, no fitting or reselection, same 95% paired upper bound and 0.10 percentage point margin."
+}

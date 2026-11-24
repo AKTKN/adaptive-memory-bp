@@ -1,0 +1,24 @@
+{
+  "stim": "1.15.0",
+  "detectors": 120,
+  "used_checks": 72,
+  "variables": 301,
+  "edges": 566,
+  "splits": {
+    "train": {
+      "seed": 17291,
+      "shots": 16384,
+      "sha256_unpacked_bytes": "0559f43ca43ff969410f5b833169d46b54051e66c7644d913f3db556cf2b461c"
+    },
+    "validation": {
+      "seed": 28463,
+      "shots": 8192,
+      "sha256_unpacked_bytes": "a9b99aaddef2c6f67127452a4ffa0acdc64c3e7a78f335f8e87c267afaeeeb1c"
+    },
+    "test": {
+      "seed": 39551,
+      "shots": 32768,
+      "sha256_unpacked_bytes": "b39f0810b2b49dae48a80c14dac1255912b3f8c34acddcb112eac748cae39829"
+    }
+  }
+}

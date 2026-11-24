@@ -1,0 +1,3 @@
+model,n,fail,unconverged,wrong_valid,mean_iter,p95_iter,p99_iter,success_le_5
+local9_additive,32768,140,0,140,2.19720458984375,4,15,31492
+local4_additive,32768,223,0,223,2.270111083984375,5,23,31392
