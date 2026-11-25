@@ -43,7 +43,7 @@ def library():
     ip = np.ctypeslib.ndpointer(np.int32,flags="C_CONTIGUOUS")
     bp = np.ctypeslib.ndpointer(np.uint8,flags="C_CONTIGUOUS")
     fp = np.ctypeslib.ndpointer(np.float64,flags="C_CONTIGUOUS")
-    lib.decode_batch.argtypes = [ct.c_int]*7+[ip]*5+[fp,bp,bp,fp]+[ct.c_double]*4+[ip]
+    lib.decode_batch.argtypes = [ct.c_int]*7+[ip]*5+[fp,np.ctypeslib.ndpointer(np.uint32,flags="C_CONTIGUOUS"),bp,fp]+[ct.c_double]*4+[ip]
     lib.decode_batch.restype = None
     return lib
 
@@ -59,7 +59,13 @@ class Decoder:
             raise ValueError("Malformed graph probabilities")
         self.prior = np.ascontiguousarray(np.log((1-p)/p))
         self.scale = max(float(np.mean(np.abs(self.prior))),1e-8)
-        self.action = np.ascontiguousarray(action,dtype=np.uint8)
+        action = np.asarray(action)
+        numeric = np.issubdtype(action.dtype, np.number) or action.dtype == np.bool_
+        if (not numeric or action.ndim != 1 or np.iscomplexobj(action)
+                or not np.all(np.isfinite(action)) or np.any(action < 0)
+                or np.any(action > 0x7fffffff) or np.any(action != np.floor(action))):
+            raise ValueError("Expected one bit mask of up to 31 observables per fault")
+        self.action = np.ascontiguousarray(action,dtype=np.uint32)
         rowptr = h.indptr
         check = np.repeat(np.arange(h.shape[0]),np.diff(rowptr))
         var = h.indices

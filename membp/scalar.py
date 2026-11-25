@@ -52,4 +52,6 @@ def decode_one(H, prior, action, syndrome, policy, config, trace=False):
         valid=np.array_equal((H@bits)%2,syndrome)
         if trace: history.append(dict(gamma=gamma.copy(),posterior=new.copy(),bits=bits.copy(),valid=valid))
         if valid or t==config["max_iter"]:
-            return np.array([int(valid),int(np.asarray(action)@bits)%2,t]),bits,history
+            logical = np.bitwise_xor.reduce(np.asarray(action, dtype=np.uint32),
+                                            where=bits.astype(bool), initial=np.uint32(0))
+            return np.array([int(valid), int(logical), t]), bits, history

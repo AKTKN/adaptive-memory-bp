@@ -1,0 +1,38 @@
+{
+  "config": "configs/bb72_smoke.yaml",
+  "cpu_counts": [
+    1,
+    4,
+    2
+  ],
+  "compared_files": [
+    "bank.json",
+    "fixed_verification.validation.npy",
+    "freeze.json",
+    "kernel_verification.json",
+    "large_counts.json",
+    "learning_curve.csv",
+    "paired.csv",
+    "relay1_20.test.npy",
+    "relay1_20.validation.npy",
+    "relay1_80.test.npy",
+    "relay1_80.validation.npy",
+    "relay5_20.test.npy",
+    "relay5_20.validation.npy",
+    "saturation.json",
+    "screen_counts.json",
+    "selections.json",
+    "tempo.test.npy",
+    "tempo.validation.npy",
+    "test.npy",
+    "test_metrics.csv",
+    "test_models.npy",
+    "train.npy",
+    "validation.npy",
+    "validation_curve.csv",
+    "validation_metrics.csv",
+    "validation_models.npy",
+    "validation_references.csv"
+  ],
+  "byte_identical": true
+}

@@ -1,0 +1,7 @@
+{
+  "shots": 1024,
+  "source": "validation",
+  "gamma": 0.1,
+  "cap": 200,
+  "different": 0
+}

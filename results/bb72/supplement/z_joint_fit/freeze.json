@@ -1,0 +1,26 @@
+{
+  "policy": 140,
+  "family": "add9_additive",
+  "candidate_ids": [
+    40,
+    48,
+    68,
+    72,
+    71,
+    80,
+    102,
+    126,
+    104,
+    134,
+    140,
+    136
+  ],
+  "validation_ids": [
+    68,
+    80,
+    126,
+    140
+  ],
+  "fit_shots": 8192,
+  "validation_shots": 2048
+}

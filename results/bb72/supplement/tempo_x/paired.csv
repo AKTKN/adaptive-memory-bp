@@ -1,0 +1,2 @@
+primary,other,n,primary_only,other_only,delta_pp,lo95_pp,hi95_pp,upper_one_sided95_pp,delta_invalid_pp,delta_iterations,iterations_lo,iterations_hi,p_mcnemar
+tempo10000,tempo200,15000,0,72,-0.48,-0.6039948171362229,-0.38136256099940136,-0.3956866405780732,-0.72,6.3038,3.540669053275082,9.066930946724918,4.235164736271502e-22

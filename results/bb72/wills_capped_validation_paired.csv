@@ -1,0 +1,2 @@
+primary,other,n,primary_only,other_only,delta_pp,lo95_pp,hi95_pp,upper_one_sided95_pp,delta_invalid_pp,delta_iterations,iterations_lo,iterations_hi,p_mcnemar
+smooth4,wills_capped,32768,93,144,-0.1556396484375,-0.2496287774257896,-0.06408082012396474,-0.07881637872905507,-0.45166015625,-25.397247314453125,-25.67026095005669,-25.12423367884956,0.0011183295988171798

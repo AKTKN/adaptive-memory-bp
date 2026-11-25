@@ -1,0 +1,18 @@
+# Fast end-to-end control for CPU-count invariance.
+circuit: z_basis
+p: 0.003
+max_iter: 20
+llr_clip: 128
+gamma_bounds: [-0.95, 0.95]
+shots: {train: 80, validation: 64, test: 96}
+seeds: {train: 101, validation: 107, test: 109, search: 47, relay: 0, tempo: 0}
+train_sizes: [16, 32, 80]
+search: {screen_shots: 32, per_family: 2, finalists: 1, subset_orders: 2}
+runtime: {cpus: auto, sampling_workers: 2, sampling_block: 16, batch: 16, checkpoint_batches: 2, relay_grain: 16}
+comparison:
+  relay_gamma0: 0.1
+  relay_interval: [-0.19, 0.26]
+  relay_recipes: {relay1_80: [8, 2, 6, 1], relay1_20: [5, 3, 5, 1], relay5_20: [5, 3, 5, 3]}
+  tempo_cap: 20
+  practical_margin_pp: 0.10
+supplement: {}

@@ -1,0 +1,33 @@
+{
+  "family": "smooth4",
+  "margin_pp": 0.1,
+  "first_all_later_equivalent": 32768,
+  "first_same_policy_through_end": 32768,
+  "train_sizes": [
+    512,
+    2048,
+    8192,
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "policy_ids": [
+    67,
+    40,
+    40,
+    68,
+    68,
+    68,
+    68
+  ],
+  "pointwise_equivalence": [
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+  ]
+}

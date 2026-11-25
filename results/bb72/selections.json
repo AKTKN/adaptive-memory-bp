@@ -1,0 +1,2690 @@
+[
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      8,
+      6,
+      2,
+      8589
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      4,
+      1,
+      3,
+      4058
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      3,
+      1,
+      2,
+      4423
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "smooth4",
+    "policy": 67,
+    "counts": [
+      2,
+      0,
+      2,
+      3800
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      3,
+      2,
+      1,
+      4987
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "add4_additive",
+    "policy": 125,
+    "counts": [
+      6,
+      3,
+      3,
+      7510
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      7,
+      4,
+      3,
+      5510
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 512,
+    "family": "instant9",
+    "policy": 176,
+    "counts": [
+      4,
+      1,
+      3,
+      3960
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      38,
+      31,
+      7,
+      34256
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      14,
+      3,
+      11,
+      18565
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      14,
+      3,
+      11,
+      18100
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 2048,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      15,
+      4,
+      11,
+      23135
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      169,
+      139,
+      30,
+      137955
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      88,
+      29,
+      59,
+      77160
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      78,
+      17,
+      61,
+      71606
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      81,
+      30,
+      51,
+      78583
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      81,
+      30,
+      51,
+      78583
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      99,
+      44,
+      55,
+      86038
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      99,
+      44,
+      55,
+      86038
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 8192,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      80,
+      22,
+      58,
+      94156
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      801,
+      663,
+      138,
+      564944
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      401,
+      90,
+      311,
+      272183
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      372,
+      108,
+      264,
+      309113
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      369,
+      103,
+      266,
+      292052
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "smooth9",
+    "policy": 71,
+    "counts": [
+      378,
+      125,
+      253,
+      350881
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      422,
+      198,
+      224,
+      346176
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      422,
+      198,
+      224,
+      346176
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 32768,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      398,
+      151,
+      247,
+      386034
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      1610,
+      1345,
+      265,
+      1129364
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      765,
+      295,
+      470,
+      635082
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      714,
+      227,
+      487,
+      615604
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      707,
+      198,
+      509,
+      580143
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      758,
+      321,
+      437,
+      648760
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      801,
+      387,
+      414,
+      687514
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      801,
+      387,
+      414,
+      687514
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 65536,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      766,
+      285,
+      481,
+      765484
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      3293,
+      2755,
+      538,
+      2274917
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      1591,
+      621,
+      970,
+      1277091
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      1480,
+      478,
+      1002,
+      1240558
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      1446,
+      443,
+      1003,
+      1165903
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      1566,
+      685,
+      881,
+      1306819
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      1640,
+      786,
+      854,
+      1377521
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      1640,
+      786,
+      854,
+      1377521
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 131072,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      1614,
+      584,
+      1030,
+      1537078
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      6653,
+      5594,
+      1059,
+      4572060
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      3190,
+      1309,
+      1881,
+      2571872
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      2987,
+      1001,
+      1986,
+      2492434
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      2918,
+      991,
+      1927,
+      2352073
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      3163,
+      609,
+      2554,
+      2120939
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 0,
+    "n": 262144,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      3210,
+      1205,
+      2005,
+      3093436
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      12,
+      9,
+      3,
+      8819
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "fixed",
+    "policy": 5,
+    "counts": [
+      4,
+      2,
+      2,
+      5539
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      5,
+      1,
+      4,
+      4541
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "smooth4",
+    "policy": 45,
+    "counts": [
+      4,
+      0,
+      4,
+      3745
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "smooth9",
+    "policy": 71,
+    "counts": [
+      3,
+      1,
+      2,
+      5083
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      6,
+      3,
+      3,
+      5595
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      6,
+      3,
+      3,
+      5595
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 512,
+    "family": "instant9",
+    "policy": 183,
+    "counts": [
+      4,
+      0,
+      4,
+      3700
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      38,
+      31,
+      7,
+      34256
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      14,
+      3,
+      11,
+      18565
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      14,
+      3,
+      11,
+      18100
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 2048,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      15,
+      4,
+      11,
+      23135
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      203,
+      170,
+      33,
+      142433
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "fixed",
+    "policy": 6,
+    "counts": [
+      80,
+      46,
+      34,
+      86827
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      74,
+      22,
+      52,
+      72112
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      77,
+      38,
+      39,
+      80084
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      77,
+      38,
+      39,
+      80084
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      80,
+      46,
+      34,
+      86827
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      80,
+      46,
+      34,
+      86827
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 8192,
+    "family": "instant9",
+    "policy": 168,
+    "counts": [
+      79,
+      38,
+      41,
+      81315
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      823,
+      688,
+      135,
+      566688
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      376,
+      85,
+      291,
+      269961
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      355,
+      111,
+      244,
+      291931
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      356,
+      130,
+      226,
+      295307
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "smooth9",
+    "policy": 71,
+    "counts": [
+      371,
+      130,
+      241,
+      350291
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      389,
+      194,
+      195,
+      344359
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      389,
+      194,
+      195,
+      344359
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 32768,
+    "family": "instant9",
+    "policy": 168,
+    "counts": [
+      378,
+      193,
+      185,
+      333475
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      1662,
+      1407,
+      255,
+      1145620
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      777,
+      180,
+      597,
+      544435
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      751,
+      255,
+      496,
+      625542
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      709,
+      262,
+      447,
+      592710
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "smooth9",
+    "policy": 71,
+    "counts": [
+      782,
+      296,
+      486,
+      711890
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      823,
+      428,
+      395,
+      697006
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      823,
+      428,
+      395,
+      697006
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 65536,
+    "family": "instant9",
+    "policy": 168,
+    "counts": [
+      789,
+      414,
+      375,
+      676558
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      3284,
+      2764,
+      520,
+      2276840
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      1568,
+      359,
+      1209,
+      1085335
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      1471,
+      491,
+      980,
+      1243143
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      1420,
+      468,
+      952,
+      1174318
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      1561,
+      718,
+      843,
+      1311426
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      1634,
+      823,
+      811,
+      1385737
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      1634,
+      823,
+      811,
+      1385737
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 131072,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      1575,
+      608,
+      967,
+      1546796
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      6653,
+      5594,
+      1059,
+      4572060
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      3190,
+      1309,
+      1881,
+      2571872
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      2987,
+      1001,
+      1986,
+      2492434
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      2918,
+      991,
+      1927,
+      2352073
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      3163,
+      609,
+      2554,
+      2120939
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 1,
+    "n": 262144,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      3210,
+      1205,
+      2005,
+      3093436
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      7,
+      7,
+      0,
+      8496
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      2,
+      2,
+      0,
+      4284
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      0,
+      0,
+      0,
+      4484
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "smooth4",
+    "policy": 50,
+    "counts": [
+      0,
+      0,
+      0,
+      4340
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      1,
+      0,
+      1,
+      3866
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      2,
+      2,
+      0,
+      5317
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      2,
+      2,
+      0,
+      5317
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 512,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      0,
+      0,
+      0,
+      5844
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      38,
+      31,
+      7,
+      34256
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      14,
+      3,
+      11,
+      18565
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      14,
+      3,
+      11,
+      18100
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 2048,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      15,
+      4,
+      11,
+      23135
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      176,
+      149,
+      27,
+      139085
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      80,
+      20,
+      60,
+      66270
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      75,
+      21,
+      54,
+      75780
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      78,
+      32,
+      46,
+      79525
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      78,
+      32,
+      46,
+      79525
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      86,
+      44,
+      42,
+      85201
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      86,
+      44,
+      42,
+      85201
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 8192,
+    "family": "instant9",
+    "policy": 166,
+    "counts": [
+      86,
+      44,
+      42,
+      85201
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      834,
+      717,
+      117,
+      580302
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      364,
+      156,
+      208,
+      322713
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      346,
+      123,
+      223,
+      312738
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      366,
+      136,
+      230,
+      296894
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      368,
+      81,
+      287,
+      267839
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      382,
+      200,
+      182,
+      347557
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      382,
+      200,
+      182,
+      347557
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 32768,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      377,
+      156,
+      221,
+      391194
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      1662,
+      1396,
+      266,
+      1145972
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      783,
+      340,
+      443,
+      644779
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      739,
+      251,
+      488,
+      622273
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      741,
+      266,
+      475,
+      589655
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      767,
+      141,
+      626,
+      530965
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      824,
+      417,
+      407,
+      692554
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      824,
+      417,
+      407,
+      692554
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 65536,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      772,
+      290,
+      482,
+      773269
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      3336,
+      2818,
+      518,
+      2293326
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "fixed",
+    "policy": 9,
+    "counts": [
+      1570,
+      346,
+      1224,
+      1085851
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      1492,
+      514,
+      978,
+      1249488
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      1455,
+      536,
+      919,
+      1183312
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      1569,
+      301,
+      1268,
+      1063064
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      1656,
+      853,
+      803,
+      1390037
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      1656,
+      853,
+      803,
+      1390037
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 131072,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      1579,
+      611,
+      968,
+      1553502
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      6653,
+      5594,
+      1059,
+      4572060
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      3190,
+      1309,
+      1881,
+      2571872
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      2987,
+      1001,
+      1986,
+      2492434
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      2918,
+      991,
+      1927,
+      2352073
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      3163,
+      609,
+      2554,
+      2120939
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 2,
+    "n": 262144,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      3210,
+      1205,
+      2005,
+      3093436
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      11,
+      9,
+      2,
+      8352
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      1,
+      0,
+      1,
+      4723
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "time",
+    "policy": 19,
+    "counts": [
+      4,
+      1,
+      3,
+      4553
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "smooth4",
+    "policy": 38,
+    "counts": [
+      2,
+      1,
+      1,
+      5361
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "smooth9",
+    "policy": 76,
+    "counts": [
+      2,
+      0,
+      2,
+      4060
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      2,
+      1,
+      1,
+      5361
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      2,
+      1,
+      1,
+      5361
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 512,
+    "family": "instant9",
+    "policy": 166,
+    "counts": [
+      2,
+      1,
+      1,
+      5361
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      38,
+      31,
+      7,
+      34256
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      14,
+      3,
+      11,
+      18565
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "time",
+    "policy": 35,
+    "counts": [
+      14,
+      3,
+      11,
+      18100
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "smooth4",
+    "policy": 40,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      15,
+      7,
+      8,
+      19359
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      17,
+      10,
+      7,
+      21783
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 2048,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      15,
+      4,
+      11,
+      23135
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      189,
+      156,
+      33,
+      139273
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      98,
+      40,
+      58,
+      78469
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      90,
+      31,
+      59,
+      76693
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      84,
+      29,
+      55,
+      72761
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      88,
+      16,
+      72,
+      65163
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      102,
+      52,
+      50,
+      85340
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      102,
+      52,
+      50,
+      85340
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 8192,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      89,
+      26,
+      63,
+      93884
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      803,
+      670,
+      133,
+      567878
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      395,
+      152,
+      243,
+      317269
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      368,
+      119,
+      249,
+      309218
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      365,
+      120,
+      245,
+      291259
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      384,
+      169,
+      215,
+      325296
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      409,
+      192,
+      217,
+      342115
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      409,
+      192,
+      217,
+      342115
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 32768,
+    "family": "instant9",
+    "policy": 168,
+    "counts": [
+      388,
+      170,
+      218,
+      330993
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      1675,
+      1401,
+      274,
+      1145035
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      823,
+      319,
+      504,
+      640716
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      763,
+      245,
+      518,
+      623736
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      740,
+      243,
+      497,
+      585973
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "smooth9",
+    "policy": 72,
+    "counts": [
+      805,
+      361,
+      444,
+      657683
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      838,
+      399,
+      439,
+      690751
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      838,
+      399,
+      439,
+      690751
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 65536,
+    "family": "instant9",
+    "policy": 168,
+    "counts": [
+      835,
+      380,
+      455,
+      669028
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      3356,
+      2816,
+      540,
+      2293053
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      1612,
+      665,
+      947,
+      1287292
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      1507,
+      500,
+      1007,
+      1247246
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      1490,
+      515,
+      975,
+      1176744
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      1585,
+      287,
+      1298,
+      1059882
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      1674,
+      822,
+      852,
+      1383943
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      1674,
+      822,
+      852,
+      1383943
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 131072,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      1627,
+      588,
+      1039,
+      1545538
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "bp",
+    "policy": 0,
+    "counts": [
+      6653,
+      5594,
+      1059,
+      4572060
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "fixed",
+    "policy": 7,
+    "counts": [
+      3190,
+      1309,
+      1881,
+      2571872
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "time",
+    "policy": 18,
+    "counts": [
+      2987,
+      1001,
+      1986,
+      2492434
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "smooth4",
+    "policy": 68,
+    "counts": [
+      2918,
+      991,
+      1927,
+      2352073
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "smooth9",
+    "policy": 80,
+    "counts": [
+      3163,
+      609,
+      2554,
+      2120939
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "add4_additive",
+    "policy": 102,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "add9_additive",
+    "policy": 134,
+    "counts": [
+      3316,
+      1650,
+      1666,
+      2769698
+    ]
+  },
+  {
+    "rep": 3,
+    "n": 262144,
+    "family": "instant9",
+    "policy": 167,
+    "counts": [
+      3210,
+      1205,
+      2005,
+      3093436
+    ]
+  }
+]

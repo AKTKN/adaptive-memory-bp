@@ -1,0 +1,18 @@
+{
+  "total_iter": 10000,
+  "warmup_iter": 0,
+  "update_interval": 8,
+  "alpha": 1.0,
+  "gamma_min": -0.14836946519592573,
+  "gamma_max": 0.5276362779372596,
+  "init_gamma_min": -0.026006480172023463,
+  "init_gamma_max": 0.15532041645384417,
+  "kappa0": 0.1558471900430157,
+  "confidence_temperature": 2.09606066949796,
+  "beta": 0.9406110908169388,
+  "zeta": 0.08640093029928987,
+  "target_temperature": 3.2160563746036845,
+  "denominator_eps": 0.0001,
+  "seed": 0,
+  "adapt": true
+}

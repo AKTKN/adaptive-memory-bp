@@ -1,0 +1,8 @@
+{
+  "checks": 252,
+  "variables": 2232,
+  "edges": 7776,
+  "observables": 12,
+  "circuit_sha256": "0852d84f8241db227955a2a5348984c0275806820ef5f42ffe502f20f70f34a4",
+  "template_sha256": "73d77549e2ec17302a2044c5ac2ed76f589cac902b64c8b2586bafb1dba9fd6c"
+}

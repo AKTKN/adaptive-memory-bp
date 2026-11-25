@@ -1,0 +1,18 @@
+{
+  "validate": {
+    "wall_seconds_including_resume": 154.31802568700004,
+    "allocated_cpus": 9
+  },
+  "test": {
+    "wall_seconds_including_resume": 358.24770145300045,
+    "allocated_cpus": 9
+  },
+  "report": {
+    "wall_seconds_including_resume": 0.616851093999685,
+    "allocated_cpus": 9
+  },
+  "supplement": {
+    "wall_seconds_including_resume": 9.722661120000339,
+    "allocated_cpus": 9
+  }
+}

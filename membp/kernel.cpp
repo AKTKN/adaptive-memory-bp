@@ -8,7 +8,7 @@ struct Graph {
     int m, n;
     const int *rows, *var, *cols, *edges, *check;
     const double *prior;
-    const uint8_t *action;
+    const uint32_t *action;
 };
 struct Workspace {
     std::vector<double> v, mu, post, delta, gamma, history, sum;
@@ -136,7 +136,7 @@ void decode(const Graph& g, Workspace& s, const uint8_t* syndrome,
 }
 extern "C" void decode_batch(int m, int n, int shots, int budget, int threads,
         int features, int additive, const int* rows, const int* var, const int* cols,
-        const int* edges, const int* check, const double* prior, const uint8_t* action,
+        const int* edges, const int* check, const double* prior, const uint32_t* action,
         const uint8_t* syndromes, const double* params, double lo, double hi,
         double cap, double scale, int* out) {
     Graph g{m,n,rows,var,cols,edges,check,prior,action};

@@ -1,5 +1,7 @@
 # 学習可能な memory strength による単一軌道の BP 復号
 
+BB72（6ラウンド、回路レベル $p=0.003$）の追加実験、実測学習曲線、Wills 条件および TEMPO-BP 比較は [BB72 実験仕様](docs/BB72.md)、[実験結果](results/bb72/REPORT.md)、[実行済み notebook](bb72_results.ipynb) にあります。YAML を指定する入口は `scripts/run_bb72.sh` です。
+
 Stim の回転表面符号の論理 $Z$ メモリについて、各変数ノードの memory strength を各反復で決定する実験です。データ、C++ 復号器、読みやすい Python の単一 shot 参照実装、学習・検証・比較プログラム、実行済み notebook を同梱します。
 
 ## 同梱実験の結果

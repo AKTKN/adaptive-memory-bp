@@ -5,3 +5,4 @@ matplotlib>=3.8,<4
 stim==1.15.0
 jupyterlab>=4,<5
 ipykernel>=6,<8
+PyYAML>=6,<7

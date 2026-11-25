@@ -1,0 +1,20 @@
+circuit: z_basis                    # AKTKN Z-memory, 6 cycles, 12 logical bits
+p: 0.003
+max_iter: 200
+llr_clip: 128.0
+gamma_bounds: [-0.95, 0.95]
+shots: {train: 262144, validation: 32768, test: 65536}
+seeds: {train: 61031, validation: 71039, test: 81041, search: 42071, relay: 0, tempo: 0}
+train_sizes: [512, 2048, 8192, 32768, 65536, 131072, 262144]
+search: {screen_shots: 2048, per_family: 32, finalists: 3, subset_orders: 4}
+runtime: {cpus: auto, sampling_workers: 2, sampling_block: 4096, batch: 1024, checkpoint_batches: 32, relay_grain: 32}
+comparison:
+  relay_gamma0: 0.1
+  relay_interval: [-0.19, 0.26]
+  relay_recipes: {relay1_80: [80, 2, 60, 1], relay1_20: [20, 9, 20, 1], relay5_20: [20, 9, 20, 5]}
+  tempo_cap: 200
+  practical_margin_pp: 0.10
+supplement:
+  wills_capped: {full_primary_shots: 2048}    # Keep the Wills stop_nconv=100 and default numerics, truncate only the budget.
+  tempo_x: {shots: 15000, test_seed: 91147}
+  z_joint: {shots: 2048, full_baseline_shots: 128, test_seed: 101159, fit_shots: 8192, validation_shots: 2048, fit_seed: 120041, validation_seed: 130043, feedback_ablation: true}

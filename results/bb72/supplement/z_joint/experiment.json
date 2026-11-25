@@ -1,0 +1,69 @@
+{
+  "circuit": "z_joint",
+  "p": 0.003,
+  "max_iter": 200,
+  "llr_clip": 128.0,
+  "gamma_bounds": [
+    -0.95,
+    0.95
+  ],
+  "shots": {
+    "test": 2048
+  },
+  "seeds": {
+    "train": 61031,
+    "validation": 71039,
+    "test": 101159,
+    "search": 42071,
+    "relay": 0,
+    "tempo": 0
+  },
+  "train_sizes": [
+    512,
+    2048,
+    8192,
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "search": {
+    "screen_shots": 2048,
+    "per_family": 32,
+    "finalists": 3,
+    "subset_orders": 4
+  },
+  "runtime": {
+    "sampling_block": 4096,
+    "relay_grain": 32
+  },
+  "comparison": {
+    "relay_gamma0": 0.1,
+    "relay_interval": [
+      -0.19,
+      0.26
+    ],
+    "relay_recipes": {
+      "relay1_80": [
+        80,
+        2,
+        60,
+        1
+      ],
+      "relay1_20": [
+        20,
+        9,
+        20,
+        1
+      ],
+      "relay5_20": [
+        20,
+        9,
+        20,
+        5
+      ]
+    },
+    "tempo_cap": 200,
+    "practical_margin_pp": 0.1
+  }
+}

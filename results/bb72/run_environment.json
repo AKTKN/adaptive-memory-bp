@@ -1,0 +1,30 @@
+{
+  "python": "3.12.14",
+  "machine": "x86_64",
+  "software": {
+    "stim": "1.15.0",
+    "tempo-bp": "0.1.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "PyYAML": "6.0.3"
+  },
+  "g++": "14.2.0",
+  "allocated_logical_cpus": 9,
+  "relay_python": "3.14.10",
+  "relay_bp": "0.2.2",
+  "relay_numpy": "2.5.5",
+  "relay_scipy": "1.18.1",
+  "tempo_commit": "2fe0b2e841322b5ede3ec50ba84cf9e41cac4aa1",
+  "circuit_repository_commit": "92e71aecb8fad3cea5c6d909876a95069e99201f",
+  "parallel_workflow_reference_commit": "14b870216ec7b62281f83ee3be3dba1130a478b8",
+  "initial_coarse_stage_wall_seconds": {
+    "train_bank_to_selections_file_mtime": 1091.46,
+    "wills_original_128_joint_at_2_cpus": 662.81,
+    "tempo_x_15000_both_caps_at_2_cpus": 32.89,
+    "wills_original_2048_primary_at_5_cpus": 107.31
+  },
+  "timing_note": "Concurrent jobs shared the 9-CPU host. Stage times may include reuse of cached outputs.",
+  "unit_tests_passed": 7
+}
